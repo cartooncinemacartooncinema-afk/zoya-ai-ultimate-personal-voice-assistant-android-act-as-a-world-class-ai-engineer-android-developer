@@ -1,16 +1,18 @@
+import React from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { ZoyaProvider } from '@/utils/zoyaStore';
 
 export default function RootLayout() {
 	return (
-		<>
+		<ZoyaProvider>
 			<Stack
 				screenOptions={{
-					headerLargeTitle: true,
-					contentStyle: { backgroundColor: '#f7f8fb' },
+					headerShown: false,
+					contentStyle: { backgroundColor: '#07080F' },
 				}}
 			/>
-			<StatusBar style="auto" />
-		</>
+			<StatusBar style="light" translucent />
+		</ZoyaProvider>
 	);
 }
